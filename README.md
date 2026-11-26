@@ -12,18 +12,19 @@ Dushanbe, Tajikistan · Open to remote backend and AI engineering opportunities
 
 ## Engineering case studies
 
-Three private projects, presented through public architecture diagrams, design decisions and documented verification boundaries. Source code remains private.
+Flagship engineering projects, presented through architecture diagrams, design decisions and documented verification boundaries. IPOS.Plan is public; the other two projects retain private source code.
 
 | Case study | Engineering focus |
 | --- | --- |
 | [Prophecy](docs/case-studies/prophecy.md) | Go, market-data ingestion, recovery, numerical features and PostgreSQL |
 | [Desktop AI workspace](docs/case-studies/desktop-ai.md) | Rust, Tauri, native model integration and protected local data |
-| [IPOS.Plan](docs/case-studies/ipos-plan.md) | Local-first architecture, editorial workflows and MCP integration |
+| [IPOS.Plan — source code](https://github.com/Human-Unit/IPOS.Plan) · [case study](docs/case-studies/ipos-plan.md) | Local-first architecture, editorial workflows and MCP integration |
 
 ## Selected public repositories
 
 | Project | What it demonstrates | Stack |
 | --- | --- | --- |
+| [IPOS.Plan](https://github.com/Human-Unit/IPOS.Plan) | Local-first editorial workspace, versioned persistence, MCP integration and automated CI | Next.js · TypeScript · IndexedDB · Playwright |
 | [University Academic Records](https://github.com/Human-Unit/MSU_tables) | Academic workflows, relational data modeling, migrations, recurring schedules and a desktop application | Go · PostgreSQL · Wails · React |
 | [Paykar.Shop](https://github.com/Human-Unit/Paykar.Shop) | Independent grocery storefront assignment with persistent carts, idempotent orders, delivery quoting and containerized local setup | Python · FastAPI · PostgreSQL · Next.js |
 | [Subscription Service](https://github.com/Human-Unit/Subscription-service) | Subscription-management API with PostgreSQL, configuration, migrations and API documentation | Go · Gin · GORM · PostgreSQL |
