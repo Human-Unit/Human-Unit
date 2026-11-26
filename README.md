@@ -1,90 +1,65 @@
 # Dilshod Mahmudov
 
-**Go Backend Developer** · Dushanbe, Tajikistan 🇹🇯
+**Go Backend Developer · Applied Mathematics & Computer Science**
 
-I build and maintain backend services, and I enjoy figuring out why a system behaves differently in production than it does in code. My work spans **Go APIs, PostgreSQL, automated testing, Linux deployments, and debugging existing systems**.
+I build backend services, investigate production failures, and develop practical software with Go, PostgreSQL and Linux. I'm also exploring local AI systems, retrieval-augmented generation (RAG) and engineering automation.
 
-I'm studying Applied Mathematics and Computer Science at **Lomonosov Moscow State University (Dushanbe Branch)** and gaining hands-on experience with real products and collaborative codebases.
+Dushanbe, Tajikistan · Open to remote backend and AI engineering opportunities
 
-[Email](mailto:ahmadsho240480@gmail.com) · [LinkedIn](https://www.linkedin.com/in/dilshod-mahmudov-747346381) · [Telegram](https://t.me/DIOADAND)
-
----
-
-## Experience
-
-### Software Developer · [Poputi](https://poputi.tj/ru)
-*Aug 2026 – Present · Dushanbe, Tajikistan*
-
-A carpooling and transport platform.
-
-- Investigated differences between an inherited codebase, its deployment, and PostgreSQL migration history.
-- Troubleshot production behavior using Linux/SSH, logs, service configuration, and database state.
-- Worked with backups, binary deployments, `systemd`, Nginx, and runtime verification to establish a safer baseline for further changes.
-
-### Backend Developer · Hadaf
-*2025 – Present · Remote*
-
-A platform connecting donors with people and institutions in need.
-
-- Contributed to a layered **Go** backend with handlers, services, repositories, and middleware.
-- Implemented REST API functionality and integration tests for registration, OTP confirmation, authentication, and protected endpoints.
-- Added Telegram alerts for application panics and HTTP 5xx responses; worked with PostgreSQL, Redis, MinIO, Docker Compose, and JWT authentication.
-
-### Backend Developer Intern · Tcell Mentor Program
-*May – Oct 2025 · Dushanbe, Tajikistan*
-
-- Developed Go REST and gRPC services with Protocol Buffers.
-- Worked on relational schemas, CRUD operations, GORM, migrations, JWT authentication, and password hashing.
-- Practiced API testing, Docker, Git workflows, and code reviews with mentor feedback.
-
-**[Read the detailed engineering experience →](docs/experience.md)**
+[LinkedIn](https://www.linkedin.com/in/dilshod-mahmudov-747346381) · [Email](mailto:ahmadsho240480@gmail.com) · [Telegram](https://t.me/DIOADAND) · [Engineering experience](docs/experience.md)
 
 ---
 
-## Selected projects
+## Selected work
 
-### [University Academic Records System](https://github.com/Human-Unit/MSU_tables)
-**Go · Wails · PostgreSQL · React · TypeScript**
+| Project | What it demonstrates | Stack |
+| --- | --- | --- |
+| [University Academic Records](https://github.com/Human-Unit/MSU_tables) | Academic workflows, relational data modeling, migrations, recurring schedules and a desktop application | Go · PostgreSQL · Wails · React |
+| [Paykar.Shop](https://github.com/Human-Unit/Paykar.Shop) | Independent grocery storefront assignment with persistent carts, idempotent orders, delivery quoting and containerized local setup | Python · FastAPI · PostgreSQL · Next.js |
+| [Subscription Service](https://github.com/Human-Unit/Subscription-service) | Subscription-management API with PostgreSQL, configuration, migrations and API documentation | Go · Gin · GORM · PostgreSQL |
+| [SolidSnakeBot](https://github.com/Human-Unit/SolidSnakeBot) | Local LLM integration, retrieval over notes, conversation history and opt-in web search | Python · LM Studio · FAISS · Telegram |
+| [Student Council](https://github.com/Human-Unit/Student_Council) | University website, reusable design system and student document workflows | Next.js · TypeScript |
+| [Go REST API](https://github.com/Human-Unit/Go_RestAPI) | Authentication endpoints, middleware and API documentation | Go · Gin · JWT · SQLite |
 
-A desktop application for academic records, attendance, examinations, teacher workloads, and recurring timetables. It includes database migrations, seed data, cascading filters, and a Go-to-React desktop bridge.
+## Professional experience
 
-### [SolidSnakeBot](https://github.com/Human-Unit/SolidSnakeBot)
-**Python · Telegram · LM Studio · FAISS · RAG**
+**Software Developer · [Poputi](https://poputi.tj/ru)**  
+*Aug 2026 – Present*
 
-A local-first AI Telegram bot using an OpenAI-compatible local model API, note retrieval, conversation history, and explicit web search. The repository includes setup and verification instructions.
+Investigated an inherited Go backend, PostgreSQL migration state and differences between deployed and local behavior. Worked with Linux/SSH, application backups, binary deployments, systemd, Nginx and runtime verification.
 
-### [Student Council Website](https://github.com/Human-Unit/Student_Council)
-**Next.js · TypeScript · UI engineering**
+**Backend Developer · Hadaf**  
+*2025 – Present*
 
-A site for the MSU Dushanbe Student Council, built around its design system. I also work on student-council communications and visual content, which gives me experience translating real organizational needs into software.
+Contributed REST API features and integration tests for registration, OTP, authentication and protected endpoints. Implemented Telegram notifications for application panics and HTTP 5xx responses in a layered Go backend.
 
----
+**Backend Developer Intern · Tcell Mentor Program**  
+*May – Oct 2025*
 
-## Tools I work with
+Developed Go REST and gRPC services, relational schemas, JWT authentication and database operations; practiced API testing, Docker and code review.
 
-| Focus | Technologies |
+[More about my engineering contributions →](docs/experience.md)
+
+## Technical toolkit
+
+| Area | Technologies |
 | --- | --- |
-| **Backend** | Go, Gin, REST, gRPC, Protocol Buffers, GORM |
-| **Data** | PostgreSQL, Redis, SQLite, MinIO, SQL migrations |
-| **Operations** | Linux, SSH, Docker/Compose, Nginx, systemd |
-| **Quality & security** | Go testing, `httptest`, API/integration testing, JWT, RBAC |
-| **Additional** | Python, C++, React/TypeScript, Telegram APIs, local LLMs/RAG |
+| Backend | Go, Gin, REST, gRPC, Protocol Buffers, GORM |
+| Data | PostgreSQL, Redis, SQLite, MinIO, SQL migrations |
+| Infrastructure | Linux, SSH, Docker Compose, Nginx, systemd |
+| Reliability | Go testing, httptest, API integration tests, JWT, RBAC |
+| AI & automation | Python, local LLMs, FAISS, RAG, Telegram APIs |
+| Additional | C++, React, TypeScript |
 
-I try to **understand the running system first**, reproduce a problem, identify the smallest safe fix, and verify that fix with tests and runtime checks.
+## Education
 
-## Education & languages
+**Lomonosov Moscow State University — Dushanbe Branch**  
+Applied Mathematics and Computer Science · 2024–2028
 
-**Lomonosov Moscow State University, Dushanbe Branch**  
-B.Sc. program in Applied Mathematics and Computer Science · 2024–2028
-
-**Languages:** Russian · Tajik · English
+Languages: Russian, Tajik, English.
 
 ---
 
-### Let's work together
+I approach engineering by understanding the running system, reproducing the problem, making a focused change and verifying it through tests and runtime checks.
 
-I'm interested in **Go backend development, backend reliability, API testing, and technical automation**, including remote opportunities.
-
-[Email me](mailto:ahmadsho240480@gmail.com) · [Connect on LinkedIn](https://www.linkedin.com/in/dilshod-mahmudov-747346381)
-
-*Build it. Understand it. Fix it properly.*
+[Get in touch](mailto:ahmadsho240480@gmail.com) · [View all repositories](https://github.com/Human-Unit?tab=repositories)
