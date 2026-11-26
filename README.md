@@ -10,7 +10,17 @@ Dushanbe, Tajikistan · Open to remote backend and AI engineering opportunities
 
 ---
 
-## Selected work
+## Engineering case studies
+
+Three private projects, presented through public architecture diagrams, design decisions and documented verification boundaries. Source code remains private.
+
+| Case study | Engineering focus |
+| --- | --- |
+| [Prophecy](docs/case-studies/prophecy.md) | Go, market-data ingestion, recovery, numerical features and PostgreSQL |
+| [Desktop AI workspace](docs/case-studies/desktop-ai.md) | Rust, Tauri, native model integration and protected local data |
+| [IPOS.Plan](docs/case-studies/ipos-plan.md) | Local-first architecture, editorial workflows and MCP integration |
+
+## Selected public repositories
 
 | Project | What it demonstrates | Stack |
 | --- | --- | --- |
